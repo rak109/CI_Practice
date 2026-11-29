@@ -11,3 +11,6 @@ def health():
 def Home():
     return "Hello CICD"
 
+@app.get("/hello")
+def hello():        
+    return "Hello World"
